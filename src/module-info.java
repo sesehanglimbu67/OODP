@@ -4,5 +4,5 @@
 /**
  * 
  */
-module workshop1 {
+module workshop2 {
 }
